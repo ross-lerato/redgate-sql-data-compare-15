@@ -69,3 +69,4 @@ Schema comparison runs as a separate project type. Create a new Schema Compare p
 Redgate SQL Data Compare is a commercial product from Redgate Software. SQL Server and Windows are trademarks of Microsoft Corporation. Feature availability and shortcut bindings may vary by build.
 
 <!-- m:75bd650615 -->
+
